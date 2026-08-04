@@ -90,7 +90,7 @@ Through this project, I learned:
 
 **Abdullah Bashir Butt**
 
-Bachelor of Information Technology (BIT) Student  
+Bachelor of Information Technology (BSIT) Student  
 University of Gujrat, Pakistan
 
 Generative AI Intern  
